@@ -6,7 +6,7 @@ Top: lavender oil 0.60 g, mandarin oil 0.40 g, blackcurrant bud absolute 0.10 g,
 Heart: lavender absolute 0.50 g, orange blossom absolute 0.40 g, jasmine absolute 0.30 g.
 Base: musk accord 0.60 g, vanilla absolute 0.50 g, cedarwood oil 0.30 g, ambergris accord 0.20 g.
 Carrier: perfumer's alcohol 25.80 g. Total: 30.00 g.
-Mix: put base, then heart, then top into a clean glass bottle on a kitchen scale, add the alcohol, cap and swirl gently. Macerate 14 days in a dark cupboard, shaking once daily, then rest 2 days before spraying.
+Mix: put base, then heart, then top into a clean glass bottle on a 0.01 g kitchen scale, add the alcohol, cap and swirl gently. Macerate 14 days in a dark cupboard, shaking once daily, then rest 2 days before spraying.
 Patch test: dab a little on the inner elbow, wait 24 hours, and do not use it if redness or itching appears. Keep away from flames and eyes."""
 LIMIT = 800
 
