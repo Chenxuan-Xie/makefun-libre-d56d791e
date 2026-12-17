@@ -28,5 +28,6 @@ def main() -> None:
     print(ENTRY)
 
 
+# Entry point: write the blend exactly as judged.
 if __name__ == "__main__":
     main()
